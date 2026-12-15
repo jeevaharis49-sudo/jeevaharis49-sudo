@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/bento-hero.svg" alt="Jeeva Haris" width="100%" />
+  <img src="./assets/hero-minimal.svg" alt="Jeeva Haris" width="100%" />
 </div>
 
 <br />
