@@ -1,75 +1,17 @@
-<svg width="880" height="240" viewBox="0 0 880 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117" />
-      <stop offset="55%" stop-color="#111827" />
-      <stop offset="100%" stop-color="#0B0F19" />
-    </linearGradient>
-    <radialGradient id="amberGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 45) rotate(135) scale(240 160)">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="indigoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 210) rotate(-25) scale(220 140)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1F2937" stroke-width="0.7" stroke-opacity="0.45" />
-    </pattern>
-  </defs>
+<svg width="880" height="190" viewBox="0 0 880 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="878.5" height="188.5" rx="12" fill="#0D1117" stroke="#21262D" stroke-width="1.5" />
 
-  <!-- Outer Bento Card -->
-  <rect x="1" y="1" width="878" height="238" rx="18" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5" />
-  <rect x="1" y="1" width="878" height="238" rx="18" fill="url(#grid)" />
-  <rect x="1" y="1" width="878" height="238" rx="18" fill="url(#amberGlow)" />
-  <rect x="1" y="1" width="878" height="238" rx="18" fill="url(#indigoGlow)" />
-
-  <!-- Top Status Pill -->
-  <rect x="36" y="32" width="188" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1" />
-  <circle cx="54" cy="46" r="4.5" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
-  </circle>
-  <text x="68" y="50" fill="#D1D5DB" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" letter-spacing="0.3">
-    Available for projects
+  <text x="44" y="56" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.2">
+    PORTFOLIO / 2026
   </text>
 
-  <!-- Right Mini Bento Tag -->
-  <rect x="698" y="32" width="146" height="28" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-  <text x="771" y="50" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
-    @jeevaharis49-sudo
-  </text>
-
-  <!-- Main Title -->
-  <text x="36" y="114" fill="#F9FAFB" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
+  <text x="44" y="106" fill="#F0F6FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">
     Jeeva Haris
   </text>
 
-  <!-- Subtitle -->
-  <text x="36" y="148" fill="#9CA3AF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="400">
-    Frontend &amp; Creative Web Developer  ·  Next.js · TypeScript · UI Craft
+  <text x="44" y="138" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="400">
+    Frontend Developer crafting minimal, motion-driven web interfaces.
   </text>
 
-  <!-- Bottom Bento Chips -->
-  <g transform="translate(36, 178)">
-    <rect x="0" y="0" width="132" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
-    <text x="66" y="20" text-anchor="middle" fill="#E5E7EB" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="500">
-      Modern Web Apps
-    </text>
-
-    <rect x="144" y="0" width="144" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
-    <text x="216" y="20" text-anchor="middle" fill="#E5E7EB" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="500">
-      Motion &amp; Smooth UX
-    </text>
-
-    <rect x="300" y="0" width="142" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
-    <text x="371" y="20" text-anchor="middle" fill="#E5E7EB" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="500">
-      Design Systems
-    </text>
-  </g>
-
-  <!-- Decorative Bento Accent Bars (Bottom Right) -->
-  <rect x="742" y="180" width="102" height="30" rx="8" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1" />
-  <text x="793" y="199" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
-    PORTFOLIO
-  </text>
+  <circle cx="826" cy="52" r="3.5" fill="#8B949E" />
 </svg>
