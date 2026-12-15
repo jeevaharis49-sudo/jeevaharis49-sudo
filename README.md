@@ -12,7 +12,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="./assets/goku-black.gif" alt="Goku Black" width="100%" />
+      <img src="./assets/goku-ui.gif" alt="Goku Ultra Instinct" width="100%" />
     </td>
   </tr>
 </table>
