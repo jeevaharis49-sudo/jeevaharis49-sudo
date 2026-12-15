@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-minimal.svg" alt="Jeeva Haris" width="100%" />
+  <img src="./assets/hero-kishore.svg" alt="Kishore" width="100%" />
 </div>
 
 <br />
@@ -44,5 +44,5 @@
 
 <p align="center">
   <a href="https://lumina-eight-pi-45.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jeevaharis49-sudo">GitHub</a>
+  <a href="https://github.com/Kishore012-student">GitHub</a>
 </p>
